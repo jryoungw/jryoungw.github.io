@@ -1,3 +1,14 @@
+---
+title: "AI 시대의 후학 양성 - 의대생과 전공의 교육의 관점에서"
+date: 2026-12-2
+tags:
+  - Medical AI
+  - Generative AI
+  - Medical Education
+  - Training
+  - Residency
+use_math: true
+---
 
 
 이 글은 Claude의 도움을 받아 작성되었습니다.
