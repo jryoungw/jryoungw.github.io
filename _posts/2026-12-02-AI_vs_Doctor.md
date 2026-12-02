@@ -30,7 +30,7 @@ use_math: true
 
 가장 먼저, 필기 지식입니다. 과를 가리지 않고 같은 추세가 반복됩니다.
 
-정형외과의 수련 중 평가인 OITE에서 2023년의 GPT-3.5는 54.3%로 1년차 전공의 수준이었고 GPT-4는 73.6%로 5년차 평균 수준이었습니다([Kung 등, JBJS Open Access 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10484364)). 2025-2026년의 [GPT-5와 Gemini 2.5 Pro](https://orthopedicreviews.openmedicalpublishing.org/article/160184.pdf)는 76.0%와 81.1%로 5년차 벤치마크를 넘었습니다. 내과에서는 GPT-4가 MKSAP 240문항에서 77.5에서 80.7%를 받아 ABIM 합격선으로 알려진 64%를 넘었고([Tarabanis 등, PLOS Digit Health 2024](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11407633/)), 피부과에서는 영국 전문의 시험 표본 84문항에서 ChatGPT-3.5가 63.1%, ChatGPT-4가 90.5%를 받았습니다([Passby 등, Clin Exp Dermatol 2024](https://westmid.openrepository.com/entities/publication/2747cd3e-1631-428a-ae25-76431de59fbb)). 통상적인 합격선은 70~72%입니다.
+정형외과의 수련 중 평가인 OITE에서 2023년의 GPT-3.5는 54.3%로 1년차 전공의 수준이었고 GPT-4는 73.6%로 5년차 평균 수준이었습니다([Kung 등, JBJS Open Access 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10484364)). 2025-2026년의 [GPT-5와 Gemini 2.5 Pro](https://orthopedicreviews.openmedicalpublishing.org/article/160184.pdf)는 76.0%와 81.1%로 5년차 벤치마크를 넘었습니다. 내과에서는 GPT-4가 MKSAP 240문항에서 77.5에서 80.7%를 받아 ABIM 합격선으로 알려진 64%를 넘었고([Tarabanis 등, PLOS Digit Health 2024](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11407633/)), 피부과에서는 영국 전문의 시험 표본 84문항에서 ChatGPT-3.5가 63.1%, ChatGPT-4가 90.5%를 받았습니다([Passby 등, Clin Exp Dermatol 2024](https://westmid.openrepository.com/entities/publication/2747cd3e-1631-428a-ae25-76431de59fbb)). 통상적인 합격선은 70-72%입니다.
 
 국내 자료도 비슷합니다. 외과 전문의 시험 280문항에서 GPT-3.5는 46.8%, GPT-4는 76.4%였고([Oh 등, Ann Surg Treat Res 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10172028)), 대한정형외과학회 전문의 시험 형식으로 만든 텍스트 문항 160개에서는 GPT-3.5가 37.5%, GPT-4가 합격선과 같은 60.0%였습니다([Kim 등, Clin Orthop Surg 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11262944/)). 재미있는 것은 언어의 영향입니다. 마취통증의학과 전공의 평가시험에서 GPT-4는 한국어로 풀면 67.8%, 같은 문항을 영어로 번역하면 75.4%를 받았습니다([Yoon 등, JMIR Med Educ 2024](https://mededu.jmir.org/2024/1/e56859)).
 
@@ -112,7 +112,7 @@ AI의 도움을 받았을 때는 누가 가장 큰 이득을 볼까요? 여러 �
 
 이 패턴은 과를 가리지 않고 가장 일관되게 나타납니다. 같은 모델이 "앞선다"는 결과와 "뒤처진다"는 결과를 모두 내는데, 달라지는 것은 시험 데이터입니다.
 
-피부과부터 봅시다. 피부 병변 분류 대회인 ISIC 2019에서 1위를 한 알고리즘의 정확도는 잘 정제된 데이터에서 82.0%였지만, 실제 임상에 가까운 데이터에서는 58.8%였습니다([Combalia 등, Lancet Digit Health 2022](https://pubmed.ncbi.nlm.nih.gov/35461690/)). 다양한 피부색을 포함한 데이터로 기존 모델 세 개를 다시 평가한 [Daneshjou 등의 연구](https://pubmed.ncbi.nlm.nih.gov/35960806/)(Sci Adv 2022)에서는 AUC가 원래 보고된 값보다 27~36% 떨어졌습니다. 공정하게 덧붙이면, 그 영상에서는 피부과 의사의 성적도 더 낮았습니다.
+피부과부터 봅시다. 피부 병변 분류 대회인 ISIC 2019에서 1위를 한 알고리즘의 정확도는 잘 정제된 데이터에서 82.0%였지만, 실제 임상에 가까운 데이터에서는 58.8%였습니다([Combalia 등, Lancet Digit Health 2022](https://pubmed.ncbi.nlm.nih.gov/35461690/)). 다양한 피부색을 포함한 데이터로 기존 모델 세 개를 다시 평가한 [Daneshjou 등의 연구](https://pubmed.ncbi.nlm.nih.gov/35960806/)(Sci Adv 2022)에서는 AUC가 원래 보고된 값보다 27-36% 떨어졌습니다. 공정하게 덧붙이면, 그 영상에서는 피부과 의사의 성적도 더 낮았습니다.
 
 영상의학에서는 외부 검증을 거친 알고리즘 86개 중 81%가 외부 데이터에서 성능이 떨어졌습니다([Yu 등, Radiol Artif Intell 2022](https://pubs.rsna.org/radiographics/doi/10.1148/ryai.210064)). 내과에서는 미국에서 가장 널리 배포된 패혈증 예측 모델이 대표적입니다. [Wong 등](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233)(JAMA Intern Med 2021)의 외부 검증에서 이 모델의 AUC는 0.63이었고, 패혈증 환자의 67%를 놓치면서 전체 입원 환자의 18%에 경보를 울렸습니다.
 
@@ -132,7 +132,7 @@ AUC가 유지되어도 안심할 수 없습니다. [Oakden-Rayner 등](https://w
 
 [Horiuchi 등](https://link.springer.com/article/10.1007/s00330-024-10902-5)(Eur Radiol 2025)은 근골격계 영상 증례 106례로 최종 진단을 맞히는 실험을 했습니다. 사람이 쓴 영상 소견을 텍스트로 받은 GPT-4의 정답률은 43%로 영상의학과 전공의(41%)와 비슷했습니다. 그런데 영상을 직접 입력받은 GPT-4V의 정답률은 8%였습니다. 영상의학 보드형 문항에서도 GPT-4V는 텍스트 문항 81.5%, 영상 문항 47.8%였습니다([Hayden 등, Radiology 2024](https://pubmed.ncbi.nlm.nih.gov/39225605/)).
 
-더 흥미로운 결과는 [Suh 등](https://ir.ymlib.yonsei.ac.kr/handle/22282913/204591)(Radiology 2024)의 연구입니다. GPT-4o의 정답률은 영상을 함께 주었을 때 59.6%, 영상 없이 글만 주었을 때 54.0%로 유의한 차이가 없었습니다. 영상이 거의 보탬이 되지 않았다는 것은, 모델이 영상을 읽어서가 아니라 함께 주어진 임상 정보로 답을 맞히고 있었다는 뜻입니다. 같은 그룹이 신경영상 401례로 평가한 [후속 연구](https://ir.ymlib.yonsei.ac.kr/handle/22282913/211526)(Korean J Radiol 2026)에서 LLM들의 top-3 정확도는 29.9~49.4%, 영상의학과 의사는 80.3%였습니다. 피부과에서도 범용 LLM에게 피부 병변 사진을 직접 읽힌 2024~2026년의 연구들은 대체로 피부과 의사에 못 미치는 결과를 보고합니다.
+더 흥미로운 결과는 [Suh 등](https://ir.ymlib.yonsei.ac.kr/handle/22282913/204591)(Radiology 2024)의 연구입니다. GPT-4o의 정답률은 영상을 함께 주었을 때 59.6%, 영상 없이 글만 주었을 때 54.0%로 유의한 차이가 없었습니다. 영상이 거의 보탬이 되지 않았다는 것은, 모델이 영상을 읽어서가 아니라 함께 주어진 임상 정보로 답을 맞히고 있었다는 뜻입니다. 같은 그룹이 신경영상 401례로 평가한 [후속 연구](https://ir.ymlib.yonsei.ac.kr/handle/22282913/211526)(Korean J Radiol 2026)에서 LLM들의 top-3 정확도는 29.9-49.4%, 영상의학과 의사는 80.3%였습니다. 피부과에서도 범용 LLM에게 피부 병변 사진을 직접 읽힌 2024-2026년의 연구들은 대체로 피부과 의사에 못 미치는 결과를 보고합니다.
 
 LLM의 영상 진단 성능은 누군가 영상에서 소견을 정확하게 읽어 글로 옮겨 주었을 때 나오는 성능입니다. 영상을 보고 무엇이 비정상인지 찾아내어 언어로 기술하는 일, 그러니까 판독의 가장 앞 단계는 여전히 사람의 몫으로 남아 있습니다.
 
@@ -144,7 +144,7 @@ AI가 진단을 맞혔다고 합시다. 그다음은 어떨까요?
 
 피부과의 전향적 연구인 [Menzies 등](https://pubmed.ncbi.nlm.nih.gov/37775188/)(Lancet Digit Health 2023)에서 AI는 진단에서는 전문의와 비슷했지만, 그 병변을 어떻게 처리할지에 대한 결정에서는 전문의보다 유의하게 열등했습니다. AI가 전문가보다 양성 병변의 제거를 더 많이 권했기 때문입니다.
 
-여기서 또 하나의 패턴이 보입니다. 실사용 도구들은 민감도를 사고 특이도를 팝니다. 영국 NHS에 배치된 피부암 AI는 흑색종 민감도가 95.0~100.0%였지만 양성 병변에 대한 특이도는 버전에 따라 40.7에서 49.4% 또는 70.1에서 73.4%였습니다([Thomas 등, Front Med 2023](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1264846/full)). 대장내시경 CADe는 선종을 더 찾지만 비종양성 용종의 절제도 함께 늘렸고, 정작 중요한 진행성 선종에는 효과가 거의 없었습니다. 네덜란드에서 보험사가 피부암 앱을 제공하자 앱 사용자는 비사용자보다 양성 피부 병변으로 진료비를 청구하는 비율이 훨씬 높았습니다(5.9% 대 1.7%, [Smak Gregoor 등, npj Digit Med 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10199884/)).
+여기서 또 하나의 패턴이 보입니다. 실사용 도구들은 민감도를 사고 특이도를 팝니다. 영국 NHS에 배치된 피부암 AI는 흑색종 민감도가 95.0-100.0%였지만 양성 병변에 대한 특이도는 버전에 따라 40.7에서 49.4% 또는 70.1에서 73.4%였습니다([Thomas 등, Front Med 2023](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1264846/full)). 대장내시경 CADe는 선종을 더 찾지만 비종양성 용종의 절제도 함께 늘렸고, 정작 중요한 진행성 선종에는 효과가 거의 없었습니다. 네덜란드에서 보험사가 피부암 앱을 제공하자 앱 사용자는 비사용자보다 양성 피부 병변으로 진료비를 청구하는 비율이 훨씬 높았습니다(5.9% 대 1.7%, [Smak Gregoor 등, npj Digit Med 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10199884/)).
 
 암을 덜 놓친다는 것과 전체적으로 더 정확하다는 것은 다른 이야기입니다. 그리고 놓치지 않으려는 도구가 만들어내는 위양성을 걸러내는 일은 결국 사람에게 돌아옵니다. 위양성 증가 없이 발견율을 올린 유방촬영 검진이 오히려 예외에 가깝습니다.
 
@@ -222,7 +222,7 @@ AI를 오래 쓰면 원래 가지고 있던 기술이 무뎌질까요? 근거는
 
 ## 사용은 이미 규범을 앞질렀다
 
-먼저 현실부터 봅시다. 미국의 5개 내과 수련 프로그램을 대상으로 한 [2024년 설문](https://scholars.duke.edu/publication/1655394)(Fried 등)에서 전공의의 26%가 LLM을 업무에 쓰고 있었는데, 정식 교육을 받은 사람은 한 명도 없었습니다. 일본의 전국 조사에서는 1~2년차 수련의 응답자 2,850명 중 1,124명이 생성형 AI를 임상 검색 도구로 쓰고 있었습니다([Miwa 등, JMIR AI 2026](https://ai.jmir.org/2026/1/e89750)). 국내에서는 2026년 11월 KAMC 학술대회에서 발표된 의대생 설문이 [보도](https://www.medigatenews.com/news/2801633541)되었는데, 약 70명의 소규모 편의 표본이기는 하지만 91%가 거의 매일 AI로 공부한다고 답했고, 68%가 틀린 AI의 답을 사실로 받아들인 적이 있다고 했습니다. 이 학생들이 곧 인턴과 1년차가 됩니다.
+먼저 현실부터 봅시다. 미국의 5개 내과 수련 프로그램을 대상으로 한 [2024년 설문](https://scholars.duke.edu/publication/1655394)(Fried 등)에서 전공의의 26%가 LLM을 업무에 쓰고 있었는데, 정식 교육을 받은 사람은 한 명도 없었습니다. 일본의 전국 조사에서는 1-2년차 수련의 응답자 2,850명 중 1,124명이 생성형 AI를 임상 검색 도구로 쓰고 있었습니다([Miwa 등, JMIR AI 2026](https://ai.jmir.org/2026/1/e89750)). 국내에서는 2026년 11월 KAMC 학술대회에서 발표된 의대생 설문이 [보도](https://www.medigatenews.com/news/2801633541)되었는데, 약 70명의 소규모 편의 표본이기는 하지만 91%가 거의 매일 AI로 공부한다고 답했고, 68%가 틀린 AI의 답을 사실로 받아들인 적이 있다고 했습니다. 이 학생들이 곧 인턴과 1년차가 됩니다.
 
 규범은 어디까지 와 있을까요? 역량 프레임워크는 여럿 나와 있고 내용도 수렴합니다. [Russell 등](https://pubmed.ncbi.nlm.nih.gov/36731054/)(Acad Med 2023)의 6개 영역, [AAMC의 원칙](https://aamc.org/about-us/mission-areas/medical-education/principles-ai-use)(2025), 자동화 편향을 명시적으로 경고한 [WHO의 지침](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models)(2024)이 대표적입니다. 미국내과학회(ACP)의 [정책 입장문](https://psnet.ahrq.gov/issue/artificial-intelligence-provision-health-care-american-college-physicians-policy-position)(2024)은 모든 교육 단계에서 AI 교육을 제공하되 의사가 독립적으로 적절한 임상 결정을 내릴 수 있어야 한다고 권고했고, 영상의학 분야 5개 학회의 [공동 성명](https://pmc.ncbi.nlm.nih.gov/articles/PMC10831521/)(2024)은 자동화 편향을 명시적으로 다루었습니다. 국내에도 델파이와 전국 설문을 거쳐 도출한 6개 영역 36개 역량이 있습니다([Lee 등, Acad Med 2024](https://pubmed.ncbi.nlm.nih.gov/38207056/)).
 
